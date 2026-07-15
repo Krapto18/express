@@ -1,0 +1,560 @@
+/* ==========================================================================
+   ShopNow Express - Hoja de estilos
+   Landing Page responsive - HTML5 + CSS3 puro (sin frameworks)
+   ========================================================================== */
+
+/* ---------- Variables de diseño (paleta y tipografía) ---------- */
+:root {
+    --color-primary: #4f46e5;      /* Índigo: confianza y tecnología */
+    --color-primary-dark: #3730a3;
+    --color-accent: #f59e0b;       /* Ámbar: promociones y energía */
+    --color-dark: #1e293b;
+    --color-text: #334155;
+    --color-muted: #64748b;
+    --color-bg: #ffffff;
+    --color-bg-soft: #f8fafc;
+    --color-bg-alt: #eef2ff;
+    --color-border: #e2e8f0;
+    --color-success: #16a34a;
+    --color-error: #dc2626;
+
+    --radius: 14px;
+    --radius-sm: 8px;
+    --shadow-sm: 0 1px 3px rgba(15, 23, 42, .08);
+    --shadow-md: 0 8px 24px rgba(15, 23, 42, .10);
+    --shadow-lg: 0 20px 45px rgba(79, 70, 229, .18);
+
+    --max-width: 1180px;
+    --font-base: 'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif;
+}
+
+/* ---------- Reset básico ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-base);
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+h1, h2, h3, h4 {
+    color: var(--color-dark);
+    line-height: 1.2;
+}
+
+/* ---------- Botones ---------- */
+.btn {
+    display: inline-block;
+    padding: .8rem 1.6rem;
+    border-radius: var(--radius-sm);
+    font-weight: 600;
+    font-size: 1rem;
+    text-align: center;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: transform .15s ease, box-shadow .15s ease, background-color .15s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn:focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 2px;
+}
+
+.btn-primary {
+    background-color: var(--color-primary);
+    color: #fff;
+    box-shadow: var(--shadow-sm);
+}
+.btn-primary:hover { background-color: var(--color-primary-dark); }
+
+.btn-secondary {
+    background-color: #fff;
+    color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+.btn-secondary:hover { background-color: var(--color-bg-alt); }
+
+.btn-outline {
+    background-color: transparent;
+    color: var(--color-primary);
+    border-color: var(--color-border);
+}
+.btn-outline:hover { border-color: var(--color-primary); }
+
+.btn-block {
+    display: block;
+    width: 100%;
+}
+
+/* ==========================================================================
+   HEADER / NAVBAR
+   ========================================================================== */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: rgba(255, 255, 255, .95);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.navbar {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: .9rem 1.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--color-dark);
+}
+.logo-mark { font-size: 1.5rem; }
+.logo-text strong { color: var(--color-primary); }
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 1.6rem;
+}
+.nav-links a {
+    font-weight: 500;
+    color: var(--color-text);
+    transition: color .15s ease;
+}
+.nav-links a:hover { color: var(--color-primary); }
+
+.btn-nav {
+    padding: .55rem 1.2rem;
+    background-color: var(--color-primary);
+    color: #fff !important;
+    border-radius: var(--radius-sm);
+}
+.btn-nav:hover { background-color: var(--color-primary-dark); }
+
+/* Menú hamburguesa (solo visible en móvil) */
+.nav-toggle-label {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    padding: .3rem;
+}
+.nav-toggle-label span {
+    display: block;
+    width: 26px;
+    height: 3px;
+    background-color: var(--color-dark);
+    border-radius: 2px;
+    transition: transform .2s ease;
+}
+
+/* ==========================================================================
+   HERO
+   ========================================================================== */
+.hero {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 4rem 1.2rem;
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.hero-content h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin-bottom: 1.1rem;
+}
+.hero-subtitle {
+    font-size: 1.15rem;
+    color: var(--color-muted);
+    margin-bottom: 1.8rem;
+    max-width: 90%;
+}
+.hero-actions {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.8rem;
+}
+.hero-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.2rem;
+    font-size: .95rem;
+    color: var(--color-text);
+    font-weight: 500;
+}
+
+/* Composición visual del hero (sin imágenes externas) */
+.hero-image {
+    position: relative;
+    min-height: 320px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hero-visual {
+    font-size: clamp(7rem, 16vw, 12rem);
+    background: linear-gradient(135deg, var(--color-primary), #818cf8);
+    width: 78%;
+    aspect-ratio: 1;
+    border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--shadow-lg);
+}
+.hero-card {
+    position: absolute;
+    background-color: #fff;
+    padding: .7rem 1.1rem;
+    border-radius: var(--radius-sm);
+    box-shadow: var(--shadow-md);
+    font-weight: 700;
+    font-size: .95rem;
+}
+.hero-card--1 { top: 8%; left: 0; color: var(--color-accent); }
+.hero-card--2 { bottom: 14%; left: 6%; color: var(--color-primary); }
+.hero-card--3 { top: 20%; right: 2%; color: var(--color-dark); }
+
+/* ==========================================================================
+   SECCIONES GENERALES
+   ========================================================================== */
+.section {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 4rem 1.2rem;
+}
+.section-head {
+    text-align: center;
+    max-width: 620px;
+    margin: 0 auto 2.6rem;
+}
+.section-head h2 {
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    margin-bottom: .6rem;
+}
+.section-head p {
+    color: var(--color-muted);
+    font-size: 1.05rem;
+}
+
+/* ---------- Beneficios ---------- */
+.beneficios { background-color: var(--color-bg-soft); max-width: 100%; }
+.beneficios .section-head,
+.beneficios .cards-grid { max-width: var(--max-width); margin-left: auto; margin-right: auto; }
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+}
+.benefit-card {
+    background-color: #fff;
+    padding: 2rem 1.4rem;
+    border-radius: var(--radius);
+    border: 1px solid var(--color-border);
+    box-shadow: var(--shadow-sm);
+    text-align: center;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+.benefit-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-md);
+}
+.benefit-icon {
+    font-size: 2.4rem;
+    margin-bottom: .8rem;
+}
+.benefit-card h3 { margin-bottom: .5rem; font-size: 1.2rem; }
+.benefit-card p { color: var(--color-muted); font-size: .95rem; }
+
+/* ---------- Categorías ---------- */
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+.category-card {
+    display: block;
+    background: linear-gradient(180deg, #fff, var(--color-bg-alt));
+    padding: 2rem 1.6rem;
+    border-radius: var(--radius);
+    border: 1px solid var(--color-border);
+    transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.category-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--color-primary);
+}
+.category-emoji {
+    font-size: 2.6rem;
+    display: block;
+    margin-bottom: .8rem;
+}
+.category-card h3 { margin-bottom: .3rem; font-size: 1.25rem; }
+.category-card p { color: var(--color-muted); font-size: .95rem; }
+
+/* ---------- Promociones ---------- */
+.promociones { background-color: var(--color-bg-soft); max-width: 100%; }
+.promociones .section-head,
+.promociones .promos-grid { max-width: var(--max-width); margin-left: auto; margin-right: auto; }
+
+.promos-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 1.5rem;
+}
+.promo-card {
+    background-color: #fff;
+    padding: 2rem 1.6rem;
+    border-radius: var(--radius);
+    border: 1px solid var(--color-border);
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: .7rem;
+}
+.promo-card--featured {
+    background: linear-gradient(135deg, var(--color-primary), #6366f1);
+    color: #fff;
+    border: none;
+}
+.promo-card--featured h3,
+.promo-card--featured p { color: #fff; }
+.promo-tag {
+    background-color: var(--color-accent);
+    color: #fff;
+    font-size: .8rem;
+    font-weight: 700;
+    padding: .3rem .8rem;
+    border-radius: 999px;
+}
+.promo-tag--alt {
+    background-color: var(--color-bg-alt);
+    color: var(--color-primary);
+}
+.promo-card h3 { font-size: 1.35rem; }
+.promo-card p { color: var(--color-muted); flex-grow: 1; }
+
+/* ---------- Info strip (pago, envío, etc.) ---------- */
+.info-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    text-align: center;
+}
+.info-item {
+    padding: 1.5rem 1rem;
+    border-radius: var(--radius);
+    background-color: var(--color-bg-alt);
+}
+.info-icon { font-size: 2rem; display: block; margin-bottom: .6rem; }
+.info-item h3 { font-size: 1.1rem; margin-bottom: .3rem; }
+.info-item p { color: var(--color-muted); font-size: .9rem; }
+
+/* ==========================================================================
+   REGISTRO / FORMULARIO
+   ========================================================================== */
+.registro { background-color: var(--color-bg-soft); max-width: 100%; }
+.registro-wrapper {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+.registro-info h2 {
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    margin-bottom: 1rem;
+}
+.registro-info p { color: var(--color-muted); margin-bottom: 1.4rem; }
+.registro-list { display: flex; flex-direction: column; gap: .6rem; font-weight: 500; }
+
+.registro-form {
+    background-color: #fff;
+    padding: 2.2rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--color-border);
+}
+.registro-form h3 { margin-bottom: 1.4rem; font-size: 1.4rem; }
+
+.form-group { margin-bottom: 1.1rem; }
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: .4rem;
+    font-size: .95rem;
+    color: var(--color-dark);
+}
+.form-group input {
+    width: 100%;
+    padding: .75rem .9rem;
+    border: 2px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    font-size: 1rem;
+    font-family: inherit;
+    transition: border-color .15s ease;
+}
+.form-group input:focus {
+    outline: none;
+    border-color: var(--color-primary);
+}
+.form-group input.invalid { border-color: var(--color-error); }
+.form-group input.valid { border-color: var(--color-success); }
+
+.hint { display: block; color: var(--color-muted); font-size: .8rem; margin-top: .3rem; }
+.error-msg { display: block; color: var(--color-error); font-size: .82rem; margin-top: .3rem; min-height: 1rem; }
+.form-success {
+    margin-top: 1rem;
+    color: var(--color-success);
+    font-weight: 600;
+    text-align: center;
+}
+
+/* ==========================================================================
+   FOOTER
+   ========================================================================== */
+.site-footer {
+    background-color: var(--color-dark);
+    color: #cbd5e1;
+    padding: 3rem 1.2rem 1.5rem;
+}
+.footer-grid {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.2fr;
+    gap: 2rem;
+}
+.logo-text--footer { color: #fff; font-size: 1.3rem; font-weight: 700; }
+.footer-col p { margin-top: .8rem; font-size: .92rem; line-height: 1.7; }
+.footer-col h4 { color: #fff; margin-bottom: .9rem; font-size: 1.05rem; }
+.footer-col ul { display: flex; flex-direction: column; gap: .5rem; }
+.footer-col ul a, .footer-col ul li { font-size: .92rem; transition: color .15s ease; }
+.footer-col ul a:hover { color: #fff; }
+.footer-bottom {
+    max-width: var(--max-width);
+    margin: 2rem auto 0;
+    padding-top: 1.5rem;
+    border-top: 1px solid #334155;
+    text-align: center;
+    font-size: .88rem;
+    color: #94a3b8;
+}
+
+/* ==========================================================================
+   MEDIA QUERIES - DISEÑO RESPONSIVE
+   ========================================================================== */
+
+/* ----- Tablet (hasta 900px) ----- */
+@media (max-width: 900px) {
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding-top: 2.5rem;
+    }
+    .hero-subtitle { max-width: 100%; margin-left: auto; margin-right: auto; }
+    .hero-actions, .hero-badges { justify-content: center; }
+    .hero-image { order: -1; min-height: 240px; }
+
+    .cards-grid { grid-template-columns: repeat(2, 1fr); }
+    .info-strip { grid-template-columns: repeat(2, 1fr); }
+    .categories-grid { grid-template-columns: repeat(2, 1fr); }
+    .promos-grid { grid-template-columns: 1fr 1fr; }
+    .promo-card--featured { grid-column: 1 / -1; }
+
+    .registro-wrapper { grid-template-columns: 1fr; gap: 2rem; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+
+/* ----- Móvil (hasta 640px) ----- */
+@media (max-width: 640px) {
+    /* Navbar: activar menú hamburguesa */
+    .nav-toggle-label { display: flex; }
+    .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        background-color: #fff;
+        border-bottom: 1px solid var(--color-border);
+        box-shadow: var(--shadow-md);
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height .3s ease;
+    }
+    .nav-toggle:checked ~ .nav-links { max-height: 400px; }
+    .nav-links li { width: 100%; }
+    .nav-links a {
+        display: block;
+        padding: .9rem 1.4rem;
+        border-top: 1px solid var(--color-border);
+    }
+    .btn-nav {
+        margin: .6rem 1.4rem;
+        text-align: center;
+    }
+
+    .section, .hero { padding: 2.8rem 1rem; }
+
+    .cards-grid,
+    .info-strip,
+    .categories-grid,
+    .promos-grid {
+        grid-template-columns: 1fr;
+    }
+    .footer-grid { grid-template-columns: 1fr; gap: 1.6rem; }
+
+    .hero-actions .btn { width: 100%; }
+    .registro-form { padding: 1.6rem; }
+}
+
+/* ----- Móvil pequeño (hasta 380px) ----- */
+@media (max-width: 380px) {
+    .logo-text { font-size: 1.05rem; }
+    .hero-badges { gap: .7rem; font-size: .85rem; }
+}

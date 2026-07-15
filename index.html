@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <!-- Viewport para diseño responsive en móviles y tablets -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ShopNow Express: compra productos de tecnología, moda, hogar, belleza y más desde un solo lugar. Rápido, seguro y cómodo.">
+    <title>ShopNow Express | Tu tienda online todo en uno</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- ============ HEADER / NAVBAR ============ -->
+    <header class="site-header" id="inicio">
+        <nav class="navbar" aria-label="Navegación principal">
+            <a href="#inicio" class="logo" aria-label="Ir al inicio">
+                <span class="logo-mark" aria-hidden="true">🛒</span>
+                <span class="logo-text">ShopNow<strong>Express</strong></span>
+            </a>
+
+            <!-- Checkbox truco para el menú hamburguesa sin JS de framework -->
+            <input type="checkbox" id="nav-toggle" class="nav-toggle" hidden>
+            <label for="nav-toggle" class="nav-toggle-label" aria-label="Abrir menú">
+                <span></span><span></span><span></span>
+            </label>
+
+            <ul class="nav-links">
+                <li><a href="#categorias">Categorías</a></li>
+                <li><a href="#beneficios">Beneficios</a></li>
+                <li><a href="#promociones">Promociones</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="#registro" class="btn btn-nav">Registrarse</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ============ HERO ============ -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Compra todo lo que quieres, en un solo lugar</h1>
+                <p class="hero-subtitle">
+                    Tecnología, moda, hogar, belleza y más. Compara precios,
+                    aprovecha promociones y recibe tus productos rápido y seguro.
+                </p>
+                <div class="hero-actions">
+                    <a href="#registro" class="btn btn-primary">Crear cuenta gratis</a>
+                    <a href="#categorias" class="btn btn-secondary">Ver categorías</a>
+                </div>
+                <ul class="hero-badges" aria-label="Garantías de la plataforma">
+                    <li>🔒 Pago 100% seguro</li>
+                    <li>🚚 Envío rápido</li>
+                    <li>↩️ Devolución fácil</li>
+                </ul>
+            </div>
+            <div class="hero-image" aria-hidden="true">
+                <div class="hero-card hero-card--1">📱 -30%</div>
+                <div class="hero-card hero-card--2">👗 Moda</div>
+                <div class="hero-card hero-card--3">🏠 Hogar</div>
+                <div class="hero-visual">🛍️</div>
+            </div>
+        </section>
+
+        <!-- ============ BENEFICIOS ============ -->
+        <section class="section beneficios" id="beneficios">
+            <div class="section-head">
+                <h2>¿Por qué elegir ShopNow Express?</h2>
+                <p>Una plataforma intuitiva, confiable y fácil de usar.</p>
+            </div>
+            <div class="cards-grid">
+                <article class="benefit-card">
+                    <div class="benefit-icon" aria-hidden="true">⚡</div>
+                    <h3>Compra rápida</h3>
+                    <p>Encuentra y compra en minutos, sin saltar entre varias páginas o tiendas.</p>
+                </article>
+                <article class="benefit-card">
+                    <div class="benefit-icon" aria-hidden="true">🛡️</div>
+                    <h3>Compra segura</h3>
+                    <p>Métodos de pago protegidos y políticas claras de devolución y atención.</p>
+                </article>
+                <article class="benefit-card">
+                    <div class="benefit-icon" aria-hidden="true">💰</div>
+                    <h3>Mejores precios</h3>
+                    <p>Compara precios y disponibilidad para tomar la mejor decisión de compra.</p>
+                </article>
+                <article class="benefit-card">
+                    <div class="benefit-icon" aria-hidden="true">📦</div>
+                    <h3>Todo en un lugar</h3>
+                    <p>Miles de productos de diferentes categorías centralizados para ti.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- ============ CATEGORÍAS ============ -->
+        <section class="section categorias" id="categorias">
+            <div class="section-head">
+                <h2>Explora nuestras categorías</h2>
+                <p>Productos para cada necesidad y estilo de vida.</p>
+            </div>
+            <div class="categories-grid">
+                <a href="#registro" class="category-card">
+                    <span class="category-emoji" aria-hidden="true">💻</span>
+                    <h3>Tecnología</h3>
+                    <p>Celulares, laptops y accesorios.</p>
+                </a>
+                <a href="#registro" class="category-card">
+                    <span class="category-emoji" aria-hidden="true">👕</span>
+                    <h3>Moda</h3>
+                    <p>Ropa y calzado para toda ocasión.</p>
+                </a>
+                <a href="#registro" class="category-card">
+                    <span class="category-emoji" aria-hidden="true">🛋️</span>
+                    <h3>Hogar</h3>
+                    <p>Muebles y artículos para tu casa.</p>
+                </a>
+                <a href="#registro" class="category-card">
+                    <span class="category-emoji" aria-hidden="true">💄</span>
+                    <h3>Belleza</h3>
+                    <p>Cuidado personal y cosméticos.</p>
+                </a>
+                <a href="#registro" class="category-card">
+                    <span class="category-emoji" aria-hidden="true">👜</span>
+                    <h3>Accesorios</h3>
+                    <p>Complementa tu estilo personal.</p>
+                </a>
+                <a href="#registro" class="category-card">
+                    <span class="category-emoji" aria-hidden="true">🧺</span>
+                    <h3>Uso diario</h3>
+                    <p>Todo lo esencial para el día a día.</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- ============ PROMOCIONES ============ -->
+        <section class="section promociones" id="promociones">
+            <div class="section-head">
+                <h2>Promociones destacadas</h2>
+                <p>Ofertas por tiempo limitado que no querrás perderte.</p>
+            </div>
+            <div class="promos-grid">
+                <article class="promo-card promo-card--featured">
+                    <span class="promo-tag">Más vendido</span>
+                    <h3>Hasta 40% en Tecnología</h3>
+                    <p>Renueva tus dispositivos con los mejores descuentos de la temporada.</p>
+                    <a href="#registro" class="btn btn-primary">Ver ofertas</a>
+                </article>
+                <article class="promo-card">
+                    <span class="promo-tag promo-tag--alt">Envío gratis</span>
+                    <h3>Moda desde S/ 29</h3>
+                    <p>Nuevas colecciones con envío gratis en tu primera compra.</p>
+                    <a href="#registro" class="btn btn-outline">Comprar</a>
+                </article>
+                <article class="promo-card">
+                    <span class="promo-tag promo-tag--alt">2x1</span>
+                    <h3>Belleza y cuidado</h3>
+                    <p>Lleva dos productos seleccionados pagando solo uno.</p>
+                    <a href="#registro" class="btn btn-outline">Comprar</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- ============ INFO / MÉTODOS DE PAGO Y ENVÍO ============ -->
+        <section class="section info-strip" aria-label="Información de compra">
+            <div class="info-item">
+                <span class="info-icon" aria-hidden="true">💳</span>
+                <h3>Métodos de pago</h3>
+                <p>Tarjetas, billeteras digitales y pago contra entrega.</p>
+            </div>
+            <div class="info-item">
+                <span class="info-icon" aria-hidden="true">⏱️</span>
+                <h3>Tiempos de entrega</h3>
+                <p>Entregas de 24 a 72 horas según tu ubicación.</p>
+            </div>
+            <div class="info-item">
+                <span class="info-icon" aria-hidden="true">🔄</span>
+                <h3>Devoluciones</h3>
+                <p>Hasta 15 días para cambios y devoluciones sin complicaciones.</p>
+            </div>
+            <div class="info-item">
+                <span class="info-icon" aria-hidden="true">🎧</span>
+                <h3>Atención al cliente</h3>
+                <p>Soporte disponible todos los días de la semana.</p>
+            </div>
+        </section>
+
+        <!-- ============ REGISTRO / CONTACTO ============ -->
+        <section class="section registro" id="registro">
+            <div class="registro-wrapper">
+                <div class="registro-info" id="contacto">
+                    <h2>Únete a ShopNow Express</h2>
+                    <p>
+                        Crea tu cuenta y empieza a comprar de forma rápida, segura
+                        y cómoda. ¿Eres una empresa o emprendedor? Publica tus
+                        productos y llega a más clientes.
+                    </p>
+                    <ul class="registro-list">
+                        <li>✅ Registro gratuito en segundos</li>
+                        <li>✅ Ofertas exclusivas para miembros</li>
+                        <li>✅ Seguimiento de tus pedidos</li>
+                    </ul>
+                </div>
+
+                <!-- Formulario con validación de contraseña en JS puro -->
+                <form class="registro-form" id="form-registro" novalidate>
+                    <h3>Crea tu cuenta</h3>
+
+                    <div class="form-group">
+                        <label for="nombre">Nombre completo</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required>
+                        <small class="error-msg" id="err-nombre"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com" required>
+                        <small class="error-msg" id="err-email"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Contraseña</label>
+                        <input type="password" id="password" name="password" placeholder="Mínimo 8 caracteres" required>
+                        <small class="hint">Debe tener 8+ caracteres, una mayúscula y un número.</small>
+                        <small class="error-msg" id="err-password"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password2">Repetir contraseña</label>
+                        <input type="password" id="password2" name="password2" placeholder="Repite tu contraseña" required>
+                        <small class="error-msg" id="err-password2"></small>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block">Registrarme</button>
+                    <p class="form-success" id="form-success" role="status" hidden>
+                        ✅ ¡Registro exitoso! Bienvenido a ShopNow Express.
+                    </p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <span class="logo-text logo-text--footer">ShopNow<strong>Express</strong></span>
+                <p>Tu plataforma de comercio electrónico todo en uno. Compra rápido, seguro y cómodo.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorías</h4>
+                <ul>
+                    <li><a href="#categorias">Tecnología</a></li>
+                    <li><a href="#categorias">Moda</a></li>
+                    <li><a href="#categorias">Hogar</a></li>
+                    <li><a href="#categorias">Belleza</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Ayuda</h4>
+                <ul>
+                    <li><a href="#info-strip">Métodos de pago</a></li>
+                    <li><a href="#info-strip">Devoluciones</a></li>
+                    <li><a href="#contacto">Atención al cliente</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contacto</h4>
+                <ul>
+                    <li>📧 hola@shopnowexpress.com</li>
+                    <li>📞 (01) 555-0123</li>
+                    <li>📍 Lima, Perú</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ShopNow Express. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
